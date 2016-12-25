@@ -53,17 +53,6 @@ duk_put_prop_string(ctx, -2, name); <br>
 duk_pop_2(ctx);
 ***
 
-**#define JS_BINDING_FUNC_ON_OBJECT(func, name)**<br>
-(we MUST check [some object] if you want to use it)
-
-**Result**  "[some object][func][name]" -> "[some object]"
-
-**Codes**
-
-duk_push_c_function(ctx, func, DUK_VARARGS); <br>
-duk_put_prop_string(ctx, -2, name); <br>
-***
-
 **#define JS_BINDING_OBJECT_ON_THIS(idx, name)**
 
 **Result**  "[this][object][name]" -> "..."
@@ -86,4 +75,28 @@ duk_dup(obj); <br>
 duk_push_pointer(ctx, native);<br>
 duk_put_prop_string(ctx, -2, name);<br>
 duk_pop(ctx);
+***
+
+
+**#define JS_BINDING_FUNC_ON_OBJECT(func, name)**<br>
+(we MUST check [some object] if you want to use it)
+
+**Result**  "[some object][func][name]" -> "[some object]"
+
+**Codes**
+
+duk_push_c_function(ctx, func, DUK_VARARGS); <br>
+duk_put_prop_string(ctx, -2, name); <br>
+***
+
+
+**#define JS_BIDNING_NATIVE_ON_OBJECT(native)**<br>
+(we MUST check [some object] if you want to use it)
+
+**Result**  "[some object][native object][name(##native##)]" -> "[some object]"
+
+**Codes**
+
+duk_push_pointer(ctx, native);<br>
+duk_put_prop_string(ctx, -2, "##native##");<br>
 ***
