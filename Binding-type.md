@@ -75,3 +75,15 @@ duk_dup(ctx, idx);<br>
 duk_put_prop_string(ctx, -2, name);<br>
 duk_pop(ctx);<br>
 ***
+
+**#define JS_BINDING_NATIVE_ON_OBJECT_WITH_NAME(obj, native, name)**
+
+**Result**  "[object]...[copy object][native object][name]" -> "[object]..."
+
+**Codes**
+
+duk_dup(obj); <br>
+duk_push_pointer(ctx, native);<br>
+duk_put_prop_string(ctx, -2, name);<br>
+duk_pop(ctx);
+***
