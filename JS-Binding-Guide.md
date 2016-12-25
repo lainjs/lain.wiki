@@ -1,3 +1,3 @@
-# JS Binding #define API
+# JS Binding #define Usage And List
 
 ...
