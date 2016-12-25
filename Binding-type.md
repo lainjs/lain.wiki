@@ -52,3 +52,13 @@ duk_push_c_function(ctx, func, DUK_VARARGS); <br>
 duk_put_prop_string(ctx, -2, name); <br>
 duk_pop_2(ctx);
 ***
+
+**#define JS_BINDING_FUNC_ON_OBJECT(func, name)**  (we'll remove it)
+
+**Result**  "[stash object][object][func][name]" -> "..."
+
+**Codes**
+
+duk_push_c_function(ctx, func, DUK_VARARGS); <br>
+duk_put_prop_string(ctx, -2, name); <br>
+***
