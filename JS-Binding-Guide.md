@@ -14,7 +14,7 @@ JS binding types : create, binding, get, push, eval
 
 **Codes**
 
-`duk_push_object(ctx);`
+duk_push_object(ctx);<br>
 ***
 
 * Binding type
@@ -27,9 +27,8 @@ JS binding types : create, binding, get, push, eval
 
 **Codes**
 
-duk_push_global_stash(ctx);
-duk_push_object(ctx);
-duk_put_prop_string(ctx, -2, obj);
-duk_pop(ctx);
-
+duk_push_global_stash(ctx);<br>
+duk_push_object(ctx);<br>
+duk_put_prop_string(ctx, -2, obj);<br>
+duk_pop(ctx);<br>
 ***
