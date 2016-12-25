@@ -53,7 +53,7 @@ duk_put_prop_string(ctx, -2, name); <br>
 duk_pop_2(ctx);
 ***
 
-**#define JS_BINDING_FUNC_ON_OBJECT(func, name)**
+**#define JS_BINDING_FUNC_ON_OBJECT(func, name)**<br>
 (we MUST check [some object] if you want to use it)
 
 **Result**  "[some object][func][name]" -> "[some object]"
