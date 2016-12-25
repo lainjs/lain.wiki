@@ -63,3 +63,15 @@ duk_pop_2(ctx);
 duk_push_c_function(ctx, func, DUK_VARARGS); <br>
 duk_put_prop_string(ctx, -2, name); <br>
 ***
+
+**#define JS_BINDING_OBJECT_ON_THIS(idx, name)**
+
+**Result**  "[this][object][name]" -> "..."
+
+**Codes**
+
+JS_GET_THIS<br>
+duk_dup(ctx, idx);<br>
+duk_put_prop_string(ctx, -2, name);<br>
+duk_pop(ctx);<br>
+***
