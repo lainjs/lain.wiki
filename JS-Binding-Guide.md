@@ -7,8 +7,8 @@ JS binding types : create, binding, get, push, eval
 ***
 * Create type
 
-**JS_CREATE_OBJECT**
+**#define JS_CREATE_OBJECT**
 
 **Result**   "..." -> "[new object]"
-
+**Codes**
 `duk_push_object(ctx);`
