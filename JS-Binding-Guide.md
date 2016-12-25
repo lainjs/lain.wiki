@@ -4,10 +4,10 @@ Lain JS Engine : [duktape](http://duktape.org/api.html)
 
 JS binding types : create, binding, get, push, eval
 
+***
 * Create type
 
-***
-
 **JS_CREATE_OBJECT**
-... -> [new object]
+
+**Result** : ... -> [new object]
 `duk_push_object(ctx);`
