@@ -37,7 +37,7 @@ duk_pop(ctx);<br>
 
 **#define JS_BINDING_THIS_ON_STASH**
 
-**Result**  "[stash object][this][name]" -> "...
+**Result**  "[stash object][this][name]" -> "..."
 
 **Codes**
 
