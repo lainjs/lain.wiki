@@ -2,7 +2,7 @@
 
 ***
 
-**#define JS_BINDING_OBJECT_ON_STASH**
+**#define JS_BINDING_OBJECT_ON_STASH(obj)**
 
 **Result**  "[stash object][object][name]" -> "..."
 
@@ -15,7 +15,7 @@ duk_pop(ctx);<br>
 ***
 
 
-**#define JS_BINDING_THIS_ON_STASH**
+**#define JS_BINDING_THIS_ON_STASH(obj)**
 
 **Result**  "[stash object][this][name]" -> "..."
 
@@ -25,4 +25,17 @@ duk_push_global_stash(ctx);<br>
 JS_GET_THIS<br>
 duk_put_prop_string(ctx, -2, obj);<br>
 duk_pop(ctx);<br>
+***
+
+
+**#define JS_BINDING_FUNC_ON_STASH(func, name)**
+
+**Result**  "[stash object][func][name]" -> "..."
+
+**Codes**
+
+duk_push_global_stash(ctx);<br>
+duk_push_c_function(ctx, func, DUK_VARARGS);<br>
+duk_put_prop_string(ctx, -2, name);<br>
+duk_pop(ctx);
 ***
