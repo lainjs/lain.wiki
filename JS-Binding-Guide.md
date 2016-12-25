@@ -9,5 +9,6 @@ JS binding types : create, binding, get, push, eval
 
 **JS_CREATE_OBJECT**
 
-**Result** : ... -> [new object]
+**Result**   "..." -> "[new object]"
+
 `duk_push_object(ctx);`
