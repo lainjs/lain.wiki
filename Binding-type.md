@@ -55,7 +55,7 @@ duk_pop_2(ctx);
 
 **#define JS_BINDING_OBJECT_ON_THIS(idx, name)**
 
-**Result**  "[object]...[this][copy object][name]" -> "..."
+**Result**  "[object]...[this][copy object][name]" -> "[object]..."
 
 **Codes**
 
