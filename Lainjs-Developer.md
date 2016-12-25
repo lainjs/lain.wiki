@@ -1,3 +1,3 @@
 Wiki For Lainjs Developer
 
-+JS Binding Guide
+* JS Binding Guide 
