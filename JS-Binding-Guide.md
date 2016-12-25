@@ -16,3 +16,20 @@ JS binding types : create, binding, get, push, eval
 
 `duk_push_object(ctx);`
 ***
+
+* Binding type
+
+***
+
+**#define JS_BINDING_OBJECT_ON_STASH**
+
+**Result**  "[stash object][object][name]" -> "[stash object]"
+
+**Codes**
+
+`duk_push_global_stash(ctx); \
+ duk_push_object(ctx); \
+ duk_put_prop_string(ctx, -2, obj); \
+ duk_pop(ctx);`
+
+***
